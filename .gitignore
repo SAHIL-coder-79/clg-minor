@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML artifacts
+# We include small .pkl models so the project works out of the box
+# ml/models/*.joblib
+# ml/models/*.pkl
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+
+# Logs & Debug files
+*.log
+error_*.txt
+real_error.txt
+build_*.txt
+build_error.txt
+eslint_error.txt
+
+# Database
+*.db

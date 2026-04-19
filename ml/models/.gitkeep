@@ -1,0 +1,2 @@
+# This directory stores serialized ML models.
+# .joblib and .pkl files are git-ignored.
